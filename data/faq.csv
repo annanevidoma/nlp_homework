@@ -1,0 +1,19 @@
+id,question,answer,source,alt_phrasings
+F1,When is the library open during the week?,"The library is open Monday through Saturday, from 08:00 to 20:00.",Self-created (modeled on common university library policies),What days of the week can I visit the library?|What time does the library close in the evening?
+F2,What is the maximum period for borrowing a book?,The standard loan period is 21 days.,Self-created (modeled on common university library policies),How long can I keep a library book before it's due?|What's the loan duration for books?
+F3,Is it possible to extend my book loan online?,"Loans can be renewed online through your library account, up to twice, as long as no one else has reserved the book.",Self-created (modeled on common university library policies),Can I renew my book loan before the due date?|How do I extend a book I already borrowed?
+F4,What is required to sign up for a library card?,New members need a valid student ID and must fill out a short registration form at the front desk.,Self-created (modeled on common university library policies),What do I need to bring to join the library?|How can I become a registered library member?
+F5,How do I reserve a room for group study?,You can reserve a group study room online through the library's booking system up to 3 days in advance.,Self-created (modeled on common university library policies),Can I book a room for a group project?|What's the process to reserve a study room?
+F6,What happens if I return a book late?,A late fee of 0.10 EUR per day is charged for overdue books.,Self-created (modeled on common university library policies),
+F7,How many books can I borrow at the same time?,Students may borrow up to 5 books at the same time.,Self-created (modeled on common university library policies),
+F8,What should I do if I lose a borrowed book?,You must report the loss to the library desk and pay the replacement cost of the book.,Self-created (modeled on common university library policies),
+F9,Does the library offer printing and scanning?,"Yes, printing and scanning services are available on the ground floor for a small fee.",Self-created (modeled on common university library policies),
+F10,Is there free wifi in the library?,"Yes, free wifi is available throughout the library building for registered students.",Self-created (modeled on common university library policies),
+F11,Can I access e-books and databases from home?,"Yes, e-books and databases can be accessed remotely after logging in with your student account.",Self-created (modeled on common university library policies),
+F12,Can I request a book from another library?,"Yes, you can request an interlibrary loan through the library website; it usually takes 5-10 working days.",Self-created (modeled on common university library policies),
+F13,Can I return books when the library is closed?,"Yes, there is a book drop box at the main entrance for after-hours returns.",Self-created (modeled on common university library policies),
+F14,Can people who are not students borrow books?,Alumni and the general public may register for a reading-room card but cannot borrow books to take home.,Self-created (modeled on common university library policies),
+F15,How can I contact library staff?,You can contact library staff by email at library@university.example or at the help desk during opening hours.,Self-created (modeled on common university library policies),
+F16,Is there a quiet study area?,"Yes, the third floor is a designated silent study area.",Self-created (modeled on common university library policies),
+F17,Is there a time limit on group study rooms?,Group study rooms can be booked for a maximum of 2 hours per day per group.,Self-created (modeled on common university library policies),
+F18,Can I borrow a laptop from the library?,"Yes, laptops can be borrowed for in-library use at the circulation desk with your student ID.",Self-created (modeled on common university library policies),
