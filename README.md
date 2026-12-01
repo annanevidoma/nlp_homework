@@ -27,6 +27,7 @@ unknown-question threshold.
 
 - `chatbot.py` — the `FAQChatbot` class (TF-IDF + cosine similarity + threshold).
 - `main.py` — console chat loop.
+- `app.py` + `templates/index.html` — interactive web interface (Flask).
 - `evaluate.py` — a 20-question benchmark (5 direct, 5 paraphrased, 5 noisy/typo,
   5 unanswerable) used to test the bot; none of these phrasings are used for
   training.
@@ -38,6 +39,21 @@ unknown-question threshold.
 
 ```powershell
 python -m pip install -r requirements.txt
+```
+
+### Web interface
+
+```powershell
+python app.py
+```
+
+Then open http://127.0.0.1:5000 in a browser. Type a question or click one
+of the suggestion chips / FAQ list entries. Each answer shows which FAQ
+entry was matched and its cosine similarity against the threshold.
+
+### Console
+
+```powershell
 python main.py
 ```
 
